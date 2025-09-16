@@ -1,0 +1,132 @@
+/* All Common CSS Part Start  */
+* {
+  margin: 0;
+  padding: 0;
+  outline: 0;
+  box-sizing: border-box;
+  font-family: "Roboto", sans-serif;
+}
+a,
+a:hover {
+  text-decoration: none;
+  display: inline-block;
+}
+ul,
+ol {
+  list-style-type: none;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin: 0;
+  padding: 0;
+  line-height: 0.8;
+}
+/* All Common CSS Part End  */
+
+/* Slider Part Start  */
+#sliderPart {
+  margin-bottom: 100px;
+}
+.overlay {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 300px;
+}
+.one {
+  background: url(../images/desktop-1.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+.two {
+  background: url(../images/desktop-2.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+.three {
+  background: url(../images/desktop-3.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+.prev {
+  color: white;
+  font-size: 50px;
+  position: absolute;
+  left: 50px;
+  top: 50%;
+  transform: translate(-50%);
+  z-index: 111;
+}
+.next {
+  color: white;
+  position: absolute;
+  font-size: 50px;
+  right: 0px;
+  top: 50%;
+  transform: translate(-50%);
+}
+.slick-dots {
+  display: flex;
+  justify-content: space-between;
+  width: 8%;
+  margin-left: 44%;
+  margin-top: -5%;
+}
+#slick-slide-control00 {
+  border: none;
+  cursor: pointer;
+  position: relative;
+  font-size: 10px;
+  background: none;
+}
+#slick-slide-control00::after {
+  position: absolute;
+  top: 0%;
+  left: 0%;
+  background: rgb(170, 58, 170);
+  height: 15px;
+  width: 15px;
+  border-radius: 50%;
+  content: "";
+}
+#slick-slide-control01 {
+  border: none;
+  cursor: pointer;
+  position: relative;
+  font-size: 10px;
+  background: none;
+}
+#slick-slide-control01::after {
+  position: absolute;
+  top: 0%;
+  left: 0%;
+  background: rgb(170, 58, 170);
+  height: 15px;
+  width: 15px;
+  border-radius: 50%;
+  content: "";
+}
+#slick-slide-control02 {
+  border: none;
+  cursor: pointer;
+  position: relative;
+  font-size: 10px;
+  background: none;
+}
+#slick-slide-control02::after {
+  position: absolute;
+  top: 0%;
+  left: 0%;
+  background: rgb(170, 58, 170);
+  height: 15px;
+  width: 15px;
+  border-radius: 50%;
+  content: "";
+}
+/* Slider Part End  */
