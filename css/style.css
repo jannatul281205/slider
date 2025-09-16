@@ -74,8 +74,8 @@ p {
 .slick-dots {
   display: flex;
   justify-content: space-between;
-  width: 8%;
-  margin-left: 44%;
+  width: 150px;
+  margin-left: 42%;
   margin-top: -5%;
 }
 #slick-slide-control00 {
@@ -94,6 +94,11 @@ p {
   width: 15px;
   border-radius: 50%;
   content: "";
+  transition: 0.3s;
+  outline: 2px solid rgb(170, 58, 170);
+}
+#slick-slide-control00:hover::after {
+  outline: 2px solid white;
 }
 #slick-slide-control01 {
   border: none;
@@ -111,6 +116,11 @@ p {
   width: 15px;
   border-radius: 50%;
   content: "";
+  transition: 0.3s;
+  outline: 2px solid rgb(170, 58, 170);
+}
+#slick-slide-control01:hover::after {
+  outline: 2px solid white;
 }
 #slick-slide-control02 {
   border: none;
@@ -128,5 +138,10 @@ p {
   width: 15px;
   border-radius: 50%;
   content: "";
+  outline: 2px solid rgb(170, 58, 170);
 }
+#slick-slide-control02:hover::after {
+  outline: 2px solid white;
+}
+
 /* Slider Part End  */
