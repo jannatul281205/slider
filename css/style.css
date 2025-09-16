@@ -94,12 +94,8 @@ p {
   width: 15px;
   border-radius: 50%;
   content: "";
-  transition: 0.3s;
-  outline: 2px solid rgb(170, 58, 170);
 }
-#slick-slide-control00:hover::after {
-  outline: 2px solid white;
-}
+
 #slick-slide-control01 {
   border: none;
   cursor: pointer;
@@ -116,12 +112,8 @@ p {
   width: 15px;
   border-radius: 50%;
   content: "";
-  transition: 0.3s;
-  outline: 2px solid rgb(170, 58, 170);
 }
-#slick-slide-control01:hover::after {
-  outline: 2px solid white;
-}
+
 #slick-slide-control02 {
   border: none;
   cursor: pointer;
@@ -138,10 +130,6 @@ p {
   width: 15px;
   border-radius: 50%;
   content: "";
-  outline: 2px solid rgb(170, 58, 170);
-}
-#slick-slide-control02:hover::after {
-  outline: 2px solid white;
 }
 
 /* Slider Part End  */
